@@ -3,7 +3,7 @@
 ## Before You Start
 This guide applies to both jailbroken and non-jailbroken iPhone/iPad devices.
 
-- **Non-jailbroken devices:** The app is NOT available on the Apple App Store yet. But don't worry! You can sideload it using AltStore (explained below). Takes about 15 minutes.
+- **Non-jailbroken devices:** The app is NOT available on the Apple App Store yet. But don't worry! You can sideload it using AltStore (or SideStore or Feather or any other AltStore alternative) which I will explain below. Takes about 15 minutes.
 - **Jailbroken devices:** Just sideload the `.ipa` file (attached to every release). Much easier.
 
 ### Prerequisites (Non-Jailbroken Devices)
@@ -35,6 +35,14 @@ https://raw.githubusercontent.com/yuroyami/syncplay-mobile/refs/heads/master/alt
 - Congrats. Now you got Syncplay for iOS!
 
 NOTE: You may need to do this again every 7 days or so. I am not sure but I heard that apps expire every 7 days or so.
+
+If you want to do the above quickly, click on this button:
+<p align="left" style="display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; align-items: start;">
+  <a href="https://celloserenity.github.io/altdirect/?url=https://raw.githubusercontent.com/yuroyami/syncplay-mobile/refs/heads/master/altstore_yuroyami.json&exclude=livecontainer,feather" target="_blank" style="display: flex; align-items: left; gap: 5px;">
+    <img src="https://github.com/CelloSerenity/altdirect/blob/main/assets/png/AltSource_Blue.png?raw=true" alt="Add AltSource" width="150">
+  </a>
+</p>
+
 ---
 
 ## Jailbroken Devices
