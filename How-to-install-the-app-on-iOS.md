@@ -85,6 +85,10 @@ Diawi is supposed to make sideloading iOS apps as easy as scanning a QR code by 
 You will be taken to a webpage that explains everything by simply scanning the QR code by your iPhone.
 
 
+### What happens if you just scan the QR code without sending me your UDID ?
+
+The installation will just fail. Your device needs to be identified properly using the UDID which is only possible if I manually add your UDID to the ipa file represented by the QRCode.
+
 ## 📲  Jailbroken Devices
 
 ### ⚠ Prerequisites
