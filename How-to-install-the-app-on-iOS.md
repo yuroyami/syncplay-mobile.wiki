@@ -76,9 +76,9 @@ Diawi is supposed to make sideloading iOS apps as easy as scanning a QR code by 
 ### If you haven't sent me your iOS UDID before: 
 1. [Get your iOS device's UDID](https://udid.tech) (with Safari browser on your iPhone/iPad). The website explains the simple steps to doing it. It will basically download a profile to your phone (which you have to go to Settings to install). Once the profile is installed, you go back to the same [website](https://udid.tech) so it checks your UDID and gives it to you.
 2. Send the UDID to me via email at: evongintoki@gmail.com (Title: iOS UDID for Syncplay Mobile)
-3. Once I confirm your UDID has been added, you can install any update released after that point. The current version will not work for you. Only scan the QR code once you know a newer version, containing your UDID, is available.
+3. I will reply to you with an email that your UDID is succesfully added to the ipa file. Once I confirm your UDID has been added, you can come here and scan the updated QR code. (Yes, it will change every time I add someone's UDID to the ipa file).
 
-### If you sent me your UDID before: Just scan this.
+### If you sent me your UDID before and I confirmed that I added it: Just scan this.
 
 <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/f8507443-924b-48d2-9c46-d6c9c969723e" />
 
