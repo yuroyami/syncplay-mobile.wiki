@@ -1,19 +1,22 @@
-# Syncplay Mobile Installation Guide
-
-## Before You Start
+#### Before You Start 👀 
 This guide applies to both jailbroken and non-jailbroken iPhone/iPad devices.
 
-- **Non-jailbroken devices:** The app is NOT available on the Apple App Store yet. But don't worry! You can sideload it using AltStore (or SideStore or Feather or any other AltStore alternative) which I will explain below. Takes about 15 minutes.
-- **Jailbroken devices:** Just sideload the `.ipa` file (attached to every release). Much easier.
+## **Non-jailbroken iOS devices:** 
+Since the app is NOT available on the Apple App Store yet, You can sideload it with one of these two ways:
 
-### Prerequisites (Non-Jailbroken Devices)
+ 1. Using AltStore (or SideStore or Feather or any other AltStore alternative): This is basically a straightforward replacement to Apple's app store. I will this one explain below. Takes about 15 minutes.
+
+ 2. [Diawi](https://www.diawi.com/): This allows the app to be installed directly to your iPhone by simpling scanning a QR Code. But there is a catch! You need to send me your device's UDID so I can green-flag your device inside the ipa to allow it to be installed. More about this is also explained below.
+
+## **Jailbroken iOS devices:** 
+Just sideload the `.ipa` file (attached to every release). Much easier.
+
+## ⚠ Prerequisites (Non-Jailbroken Devices)
 - Your iPhone/iPad
 - Your PC (macOS or Windows) and a USB cable to connect your iPhone/iPad to your PC.
 - An internet connection
 
----
-
-## Non-Jailbroken Devices
+## 📲 Non-Jailbroken Devices - AltStore Method
 
 ### 1. Install AltStore to Your iPhone
 Follow the official guides (they're very clear):
@@ -43,9 +46,25 @@ If you want to do the above quickly, click on this button:
   </a>
 </p>
 
----
+## 📲  Non-Jailbroken Devices - AltStore alternatives
 
-## Jailbroken Devices
+AltStore is not the only sideloader that exists. There exists **many** different ways to do it. The most common alternatives are:
+
+1. [SideStore](https://sidestore.io/): This is basically the same as AltStore. The only difference being that it's **slightly** smarter. AltStore requires that you keep the AltServer running every 7 days or so, to prevent the app from expiring on your iPhone device. SideStore bypasses this so you only need to do the initial setup with the PC and everything.
+
+* Similarties with AltStore: Needs PC, USB Cable and server setup. Uses AltSources to install the apps to your device.
+* Differences with AltStore: App doesn't expire after 7 days. It will be installed permanently.
+
+2. [LiveContainer](): This is basically a "sandbox" that runs iOS apps WITHOUT INSTALLING them. Basically the same concept as a Virtual Machine. I am not sure about the trade-offs and pros and cons, but it does sound like a reliable solution.
+
+3. [Feather](https://www.feather-ios.com): This is not an alternative store. I'm not sure how it exactly works so please check it out by yourself.
+
+## 📲  Non-Jailbroken Devices - Diawi
+
+
+
+## 📲  Jailbroken Devices
+
 
 ### Installation
 - Download the latest `.ipa` file from the GitHub releases page
