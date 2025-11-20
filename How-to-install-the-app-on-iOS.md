@@ -50,6 +50,8 @@ If you want to do the above quickly, click on this button:
 - Your iPhone/iPad.
 - Your PC (macOS or Windows) and a USB cable to connect your iPhone/iPad to your PC.
 - An internet connection
+
+### So what are the alternatives ?
 AltStore is not the only sideloader that exists. There exists **many** different ways to do it. The most common alternatives are:
 
 1. [SideStore](https://sidestore.io/): This is basically the same as AltStore. The only difference being that it's **slightly** smarter. AltStore requires that you keep the AltServer running every 7 days or so, to prevent the app from expiring on your iPhone device. SideStore bypasses this so you only need to do the initial setup with the PC and everything.
@@ -63,14 +65,20 @@ AltStore is not the only sideloader that exists. There exists **many** different
 
 ## 📲  Non-Jailbroken Devices - Diawi method
 
-Diawi is supposed to make sideloading iOS apps as easy as scanning a QR code by your iPhone. But it will only work **if your device's UDID is already included in the app file**. For those interested in this method (for future updates).
+### ⚠ Prerequisites
+- Your iPhone/iPad. Yep, you don't need a PC.
+- Your iOS device's UDID (it's a small text that identifies to your iPhone)
+- An internet connection
 
-If you haven't sent me your iOS UDID before: 
+Diawi is supposed to make sideloading iOS apps as easy as scanning a QR code by your iPhone. But it will only work **if your device's UDID is already included in the app file**.
+
+
+### If you haven't sent me your iOS UDID before: 
 1. [Get your iOS device's UDID](https://udid.tech) (with Safari browser on your iPhone/iPad). The website explains the simple steps to doing it. It will basically download a profile to your phone (which you have to go to Settings to install). Once the profile is installed, you go back to the same [website](https://udid.tech) so it checks your UDID and gives it to you.
 2. Send the UDID to me via email at: evongintoki@gmail.com (Title: iOS UDID for Syncplay Mobile)
 3. Once I confirm your UDID has been added, you can install any update released after that point. The current version will not work for you. Only scan the QR code once you know a newer version, containing your UDID, is available.
 
-If you sent me your UDID before: Just scan this.
+### If you sent me your UDID before: Just scan this.
 
 <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/f8507443-924b-48d2-9c46-d6c9c969723e" />
 
@@ -79,6 +87,9 @@ You will be taken to a webpage that explains everything by simply scanning the Q
 
 ## 📲  Jailbroken Devices
 
+### ⚠ Prerequisites
+- Your iPhone/iPad.
+- An internet connection
 
 ### Installation
 - Download the latest `.ipa` file from the GitHub releases page
@@ -87,4 +98,4 @@ You will be taken to a webpage that explains everything by simply scanning the Q
 
 ---
 
-Please let me know if you have any questions.
+That's it 🎉. You have sideloaded Syncplay to your iOS just like those with Android do it! Please post your questions in the [discussions](https://github.com/yuroyami/syncplay-mobile/discussions) section.
