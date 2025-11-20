@@ -4,9 +4,9 @@
 ### **Non-jailbroken iOS devices:** 
 Since the app is NOT available on the Apple App Store yet, You can sideload it with one of these two ways:
 
- 1. Using AltStore (or SideStore or Feather or any other AltStore alternative): This is basically a straightforward replacement to Apple's app store. I will this one explain below. Takes about 15 minutes.
+ 1. Using AltStore (or SideStore or Feather or any other AltStore alternative): This is basically a straightforward replacement to Apple's app store. I will this one explain below. Takes about 15 minutes. This method is great if you want to install the app NOW.
 
- 2. [Diawi](https://www.diawi.com/): This allows the app to be installed directly to your iPhone by simpling scanning a QR Code. But there is a catch! You need to send me your device's UDID so I can green-flag your device inside the ipa to allow it to be installed. More about this is also explained below.
+ 2. [Diawi](https://www.diawi.com/): This allows the app to be installed directly to your iPhone by simpling scanning a QR Code. But there is a catch! You need to send me your device's UDID so I can green-flag your device inside the ipa to allow it to be installed. More about this is also explained below. This method is great if you can wait until I add your device to the ipa file (because your device has to be registered inside the ipa file).
 
 ### **Jailbroken iOS devices:** 
 Just sideload the `.ipa` file (attached to every release). Much easier.
