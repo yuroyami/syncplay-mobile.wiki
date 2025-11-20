@@ -62,7 +62,7 @@ AltStore is not the only sideloader that exists. There exists **many** different
 Diawi is supposed to make sideloading iOS apps as easy as scanning a QR code by your iPhone. But it will only work **if your device's UDID is already included in the app file**. For those interested in this method (for future updates).
 
 If you haven't sent me your iOS UDID before: 
-1. [Get your iOS device's UDID](https://udid.tech) (with Safari browser on your iPhone/iPad). The website explains the simple steps to doing it. It will basically install a profile to your phone and then you go back to the website and it checks your UDID and gives it to you.
+1. [Get your iOS device's UDID](https://udid.tech) (with Safari browser on your iPhone/iPad). The website explains the simple steps to doing it. It will basically download a profile to your phone (which you have to go to Settings to install). Once the profile is installed, you go back to the same [website](https://udid.tech) so it checks your UDID and gives it to you.
 2. Send the UDID to me via email at: evongintoki@gmail.com (Title: iOS UDID for Syncplay Mobile)
 3. Once I confirm your UDID has been added, you can install any update released after that point. The current version will not work for you. Only scan the QR code once you know a newer version, containing your UDID, is available.
 
