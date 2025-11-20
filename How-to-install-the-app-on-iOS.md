@@ -12,8 +12,8 @@ Since the app is NOT available on the Apple App Store yet, You can sideload it w
 Just sideload the `.ipa` file (attached to every release). Much easier.
 
 ## ⚠ Prerequisites (Non-Jailbroken Devices)
-- Your iPhone/iPad
-- Your PC (macOS or Windows) and a USB cable to connect your iPhone/iPad to your PC.
+- Your iPhone/iPad (needed for all methods).
+- Your PC (macOS or Windows) and a USB cable to connect your iPhone/iPad to your PC. (needed for AltStore method or its alternatives. NOT Needed for Diawi method).
 - An internet connection
 
 ## 📲 Non-Jailbroken Devices - AltStore Method
