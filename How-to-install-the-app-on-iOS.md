@@ -11,12 +11,12 @@ Since the app is NOT available on the Apple App Store yet, You can sideload it w
 ### **Jailbroken iOS devices:** 
 Just sideload the `.ipa` file (attached to every release). Much easier.
 
-## ⚠ Prerequisites (Non-Jailbroken Devices)
-- Your iPhone/iPad (needed for all methods).
-- Your PC (macOS or Windows) and a USB cable to connect your iPhone/iPad to your PC. (needed for AltStore method or its alternatives. NOT Needed for Diawi method).
-- An internet connection
-
 ## 📲 Non-Jailbroken Devices - AltStore Method
+
+### ⚠ Prerequisites
+- Your iPhone/iPad.
+- Your PC (macOS or Windows) and a USB cable to connect your iPhone/iPad to your PC.
+- An internet connection
 
 ### 1. Install AltStore to Your iPhone
 Follow the official guides (they're very clear):
@@ -46,6 +46,10 @@ If you want to do the above quickly, click on this button:
 
 ## 📲  Non-Jailbroken Devices - AltStore alternatives
 
+### ⚠ Prerequisites
+- Your iPhone/iPad.
+- Your PC (macOS or Windows) and a USB cable to connect your iPhone/iPad to your PC.
+- An internet connection
 AltStore is not the only sideloader that exists. There exists **many** different ways to do it. The most common alternatives are:
 
 1. [SideStore](https://sidestore.io/): This is basically the same as AltStore. The only difference being that it's **slightly** smarter. AltStore requires that you keep the AltServer running every 7 days or so, to prevent the app from expiring on your iPhone device. SideStore bypasses this so you only need to do the initial setup with the PC and everything.
