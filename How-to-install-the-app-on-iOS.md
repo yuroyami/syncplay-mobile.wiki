@@ -1,14 +1,14 @@
-#### Before You Start 👀 
-This guide applies to both jailbroken and non-jailbroken iPhone/iPad devices.
 
-## **Non-jailbroken iOS devices:** 
+👀 This guide applies to both jailbroken and non-jailbroken iPhone/iPad devices.
+
+### **Non-jailbroken iOS devices:** 
 Since the app is NOT available on the Apple App Store yet, You can sideload it with one of these two ways:
 
  1. Using AltStore (or SideStore or Feather or any other AltStore alternative): This is basically a straightforward replacement to Apple's app store. I will this one explain below. Takes about 15 minutes.
 
  2. [Diawi](https://www.diawi.com/): This allows the app to be installed directly to your iPhone by simpling scanning a QR Code. But there is a catch! You need to send me your device's UDID so I can green-flag your device inside the ipa to allow it to be installed. More about this is also explained below.
 
-## **Jailbroken iOS devices:** 
+### **Jailbroken iOS devices:** 
 Just sideload the `.ipa` file (attached to every release). Much easier.
 
 ## ⚠ Prerequisites (Non-Jailbroken Devices)
@@ -24,7 +24,7 @@ Follow the official guides (they're very clear):
 - **macOS:** [AltStore macOS Installation](https://faq.altstore.io/altstore-classic/how-to-install-altstore-macos)
 
 When you download and open AltServer, choose your iPhone/iPad device. It will install `AltStore` to it.
-You don't need to do anything from your PC anymore once AltStore is installed to your iPhone/iPad. However, the AltServer has to be running (later) when the app is about to be installed, and it has to be connected to the internet. The `AltServer` simply does everything behind the scenes.
+You don't need to do anything from your PC anymore once AltStore is installed to your iPhone/iPad. However, the AltServer has to be running (later) when the app is about to be installed, and it has to be connected to the internet. The `AltServer` simply does everything behind the scenes. Also, every 7 days or so, the app has to be "renewed" (AltServer will take care of that). So make sure your PC is running and connected to the internet every 7 days or so.
 
 ### 2. Add 'Syncplay for iOS' Source to AltStore
 - Open AltStore on your device
@@ -36,8 +36,6 @@ https://raw.githubusercontent.com/yuroyami/syncplay-mobile/refs/heads/master/alt
 - Open the source and install Syncplay
 - You may see a Patreon prompt—don't worry, installation is completely free :)
 - Congrats. Now you got Syncplay for iOS!
-
-NOTE: You may need to do this again every 7 days or so. I am not sure but I heard that apps expire every 7 days or so.
 
 If you want to do the above quickly, click on this button:
 <p align="left" style="display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; align-items: start;">
@@ -55,12 +53,21 @@ AltStore is not the only sideloader that exists. There exists **many** different
 * Similarties with AltStore: Needs PC, USB Cable and server setup. Uses AltSources to install the apps to your device.
 * Differences with AltStore: App doesn't expire after 7 days. It will be installed permanently.
 
-2. [LiveContainer](): This is basically a "sandbox" that runs iOS apps WITHOUT INSTALLING them. Basically the same concept as a Virtual Machine. I am not sure about the trade-offs and pros and cons, but it does sound like a reliable solution.
+2. [LiveContainer](https://github.com/LiveContainer/LiveContainer): This is basically a "sandbox" app that runs iOS apps WITHOUT INSTALLING them. Basically the same concept as a Virtual Machine. I am not sure about the trade-offs and pros and cons, but it does sound like a reliable solution. The funny part is that you need to install LiveContainer app via Altstore in order to use it because it doesn't exist on the Apple store either. This beats the whole purpose of skipping the AltStore method. But you might need it to run other iOS apps in the future. 
 
 3. [Feather](https://www.feather-ios.com): This is not an alternative store. I'm not sure how it exactly works so please check it out by yourself.
 
-## 📲  Non-Jailbroken Devices - Diawi
+## 📲  Non-Jailbroken Devices - Diawi method
 
+Diawi is supposed to make sideloading iOS apps as easy as scanning a QR code by your iPhone. But it will only work **if your device's UDID is already included in the app file**. For those interested in this method (for future updates).
+
+1. [Get your iOS device's UDID](https://udid.tech) (with Safari browser on your iPhone/iPad). The website explains the simple steps to doing it. It will basically install a profile to your phone and then you go back to the website and it checks your UDID and gives it to you.
+2. Send the UDID to me via email at: evongintoki@gmail.com (Title: iOS UDID for Syncplay Mobile)
+3. Once I confirm your UDID has been added, you can install any update released after that point. The current version will not work for you. Only scan the QR code once you know a newer version, containing your UDID, is available.
+
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/f8507443-924b-48d2-9c46-d6c9c969723e" />
+
+You will be taken to a webpage that explains everything by simply scanning the QR code by your iPhone.
 
 
 ## 📲  Jailbroken Devices
